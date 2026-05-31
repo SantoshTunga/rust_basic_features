@@ -29,7 +29,7 @@ pub fn verify_ownership_with_functions() {
     takes_ownership(s1); // s1 is moved to the function, s1 is no longer valid
     // we can pass S1.clone() to the function to create a copy of the string and pass it to the function,
     // but it is not recommended as  it can be expensive in terms of performance.
-    // println!("s1: {}", s1); // This will cause a compile-time error
+    // println!("s1: {}", s1); // This will cause a compile-time error 
 
     let mut s2 = String::from("Santosh2");
     takes_mut_reference(&mut s2); // we can pass a reference to the function, s2 is still valid after the function call
